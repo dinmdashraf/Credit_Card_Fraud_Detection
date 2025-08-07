@@ -1,0 +1,23 @@
+Project_4_Credit_Card_Fraud_Detection/
+├── dataset/
+│   └── creditcard.csv
+├── svm_model.py
+├── knn_model.py
+├── ann_model.py
+├── utils.py
+
+
+1. cd "C:\Users\DIN\Desktop\Python Projects\Project_4_Credit_Card_Fraud_Detection"
+
+2. .\venv311\Scripts\activate
+
+3. python fraud_detection.py
+
+OR=>
+
+4. python svm_gui.py
+
+OR=>
+
+5. python knn_gui.py
+
